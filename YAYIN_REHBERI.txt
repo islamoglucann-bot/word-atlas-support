@@ -1,0 +1,12 @@
+WORD ATLAS – GitHub Pages yayını
+
+1. GitHub’da ayrı bir PUBLIC depo oluştur: word-atlas-support. Oyun kodu depon PRIVATE kalsın.
+2. Bu ZIP içinden index.html, privacy.html, support.html ve icon.png dosyalarını yeni deponun ana dizinine yükle ve Commit changes yap.
+3. Settings > Pages > Build and deployment > Source: Deploy from a branch. Branch: main, folder: /(root). Save.
+4. GitHub Pages yayınlandıktan sonra Settings > Pages bölümündeki Visit site adresini kopyala.
+5. Support URL: https://KULLANICI_ADIN.github.io/word-atlas-support/support.html
+   Privacy Policy URL: https://KULLANICI_ADIN.github.io/word-atlas-support/privacy.html
+   Marketing URL (isteğe bağlı): https://KULLANICI_ADIN.github.io/word-atlas-support/
+6. İki adresi oturum kapalı bir tarayıcıda açarak kontrol et. Oyunun ayarlar ekranına da gizlilik bağlantısı eklenmeli.
+
+YAYIN ÖNCESİ: Cano Gam Studio görünen marka adıdır. Gerçek veri sorumlusu (Apple geliştirici hesabındaki kişi/şirket) kimliği ve gerekiyorsa yasal iletişim adresi eklenmeli. Nihai AdMob/StoreKit SDK yapılandırması, izinler, reklam ortakları, veri türleri, saklama süreleri, işleme amaçları/hukuki dayanaklar ve yaş politikası doğrulanarak metin güncellenmeli. App Store Privacy beyanları fiili derlemeye göre doldurulmalı. Bu politika taslağı hukuki uygunluk garantisi değildir.
